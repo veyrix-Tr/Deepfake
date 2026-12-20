@@ -11,4 +11,4 @@ and one it gets wrong, for honesty).
 | 0:40-1:10 | **Video tab**: upload a fake DFDC clip | "For video, it samples 16 frames, scores the face in each, and averages over time. This chart shows suspicion frame by frame; here are the most suspicious frames." |
 | 1:10-1:30 | **Compare models tab** | "I compared three models. The two off-the-shelf ones were near coin-flip on real-world compressed video..." |
 | 1:30-1:50 | `reports/REPORT.md` (ROC + confusion matrix) | "...so I trained a linear probe on 1,200 DFDC videos. It raised accuracy from about 47% to 89% on a held-out test set. Here's where it still fails." |
-| 1:50-2:00 | README / GitHub | "It's deployed on [HF Spaces / Streamlit Cloud]; the code and accuracy notes are on GitHub. Scores are evidence, not proof." |
+| 1:50-2:00 | README / GitHub | "It's deployed on Streamlit Cloud at deepfake-dtctr.streamlit.app; the code and accuracy notes are on GitHub. Scores are evidence, not proof." |

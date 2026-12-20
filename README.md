@@ -13,7 +13,7 @@ Upload an image or short video -> faces are detected and cropped -> a Vision Tra
 the probability that it is **AI-manipulated** -> you get a REAL / UNCERTAIN / FAKE verdict, per-face boxes,
 and for videos a suspicion-over-time chart.
 
-**Live demo:** _add your HF Spaces / Streamlit Cloud link here_ | **Demo video:** _add link_
+**Live demo:** https://deepfake-dtctr.streamlit.app/ | **Demo video:** _add link_
 
 **New to data science?** Start with the full learning guide: [docs/LEARN.md](docs/LEARN.md). It covers the concepts, a code walkthrough, results, the hardest problems, interview Q&A, and video links.
 
