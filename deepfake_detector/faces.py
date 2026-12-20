@@ -1,9 +1,9 @@
 """Face detection + cropping.
 
-Backends:
+Backends, tried in order until one finds a face:
   1. MediaPipe Face Detector (Tasks API) - fast and accurate for close/medium faces
-  2. OpenCV Haar cascade - ships with OpenCV; used when MediaPipe is unavailable
-     or finds nothing (e.g. small, distant faces)
+  2. OpenCV YuNet - small CNN detector; finds small/distant faces MediaPipe misses
+  3. OpenCV Haar cascade - only used if YuNet can't be loaded (more false detections)
 
 All images in this package are **RGB uint8 numpy arrays** of shape (H, W, 3).
 """
@@ -17,17 +17,20 @@ import cv2
 import numpy as np
 
 
+MODELS_DIR = Path(__file__).resolve().parent.parent / "models"
 MP_MODEL_URL = ("https://storage.googleapis.com/mediapipe-models/face_detector/"
                 "blaze_face_short_range/float16/latest/blaze_face_short_range.tflite")
-MP_MODEL_PATH = Path(__file__).resolve().parent.parent / "models" / "blaze_face_short_range.tflite"
+YUNET_URL = ("https://github.com/opencv/opencv_zoo/raw/main/models/"
+             "face_detection_yunet/face_detection_yunet_2023mar.onnx")
 
 
-def _mediapipe_model() -> str:
-    """Download MediaPipe's face detector model (~230 KB) on first use."""
-    if not MP_MODEL_PATH.exists():
-        MP_MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
-        urllib.request.urlretrieve(MP_MODEL_URL, MP_MODEL_PATH)
-    return str(MP_MODEL_PATH)
+def _download(url: str) -> str:
+    """Download a small model file (~230 KB) into models/ on first use."""
+    path = MODELS_DIR / url.rsplit("/", 1)[-1]
+    if not path.exists():
+        MODELS_DIR.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(url, path)
+    return str(path)
 
 
 @dataclass
@@ -55,18 +58,17 @@ def expand_box(x: float, y: float, w: float, h: float, img_w: int, img_h: int,
 
 class FaceDetector:
     def __init__(self, backend: str = "auto", min_confidence: float = 0.5,
-                 margin: float = 0.25, min_size: int = 40):
+                 margin: float = 0.25, min_size: int = 24):
         self.min_confidence = min_confidence
         self.margin = margin
         self.min_size = min_size
-        self._mp = None
-        self._haar = None
+        self._mp = self._yunet = self._haar = None
 
         if backend in ("auto", "mediapipe"):
             try:
                 import mediapipe as mp
                 from mediapipe.tasks.python import BaseOptions, vision
-                opts = vision.FaceDetectorOptions(base_options=BaseOptions(model_asset_path=_mediapipe_model()),
+                opts = vision.FaceDetectorOptions(base_options=BaseOptions(model_asset_path=_download(MP_MODEL_URL)),
                                                   min_detection_confidence=min_confidence)
                 self._mp = vision.FaceDetector.create_from_options(opts)
                 self._mp_image = lambda rgb: mp.Image(image_format=mp.ImageFormat.SRGB,
@@ -75,13 +77,16 @@ class FaceDetector:
             except Exception as exc:  # not installed / API changed / unsupported Python
                 if backend == "mediapipe":
                     raise RuntimeError(f"MediaPipe unavailable: {exc}") from exc
-        # Haar is always loaded: it is the main detector without MediaPipe, and a backup for
-        # small/distant faces that MediaPipe's short-range model misses.
-        self._haar = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
-        if self._haar.empty():
-            raise RuntimeError("Could not load OpenCV Haar cascade")
+        # Backup detector for small/distant faces that MediaPipe's short-range model misses.
+        try:
+            self._yunet = cv2.FaceDetectorYN.create(_download(YUNET_URL), "", (320, 320),
+                                                    max(0.6, min_confidence))
+        except Exception:  # offline or old OpenCV: fall back to Haar
+            self._haar = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+            if self._haar.empty():
+                raise RuntimeError("Could not load any face detector")
         if self._mp is None:
-            self.backend = "opencv-haar"
+            self.backend = "opencv-yunet" if self._yunet is not None else "opencv-haar"
 
     # ------------------------------------------------------------------ detection
     def _raw_boxes(self, rgb: np.ndarray) -> list[tuple[float, float, float, float, float]]:
@@ -91,6 +96,11 @@ class FaceDetector:
             if res.detections:
                 return [(d.bounding_box.origin_x, d.bounding_box.origin_y, d.bounding_box.width,
                          d.bounding_box.height, float(d.categories[0].score)) for d in res.detections]
+        if self._yunet is not None:
+            h, w = rgb.shape[:2]
+            self._yunet.setInputSize((w, h))
+            _, found = self._yunet.detect(cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR))
+            return [] if found is None else [tuple(map(float, (*r[:4], r[-1]))) for r in found]
         gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
         gray = cv2.equalizeHist(gray)
         boxes = self._haar.detectMultiScale(gray, scaleFactor=1.1, minNeighbors=5,

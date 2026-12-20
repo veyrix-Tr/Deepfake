@@ -20,7 +20,7 @@ and for videos a suspicion-over-time chart.
 ## Pipeline
 
 ```
-image / video -> sample N frames (OpenCV) -> detect faces (MediaPipe, Haar backup)
+image / video -> sample N frames (OpenCV) -> detect faces (MediaPipe, YuNet backup)
              -> crop each face + 25% margin -> ViT classifier -> P(fake) per face
              -> image: max over faces  |  video: mean over frames -> verdict
 ```
@@ -67,7 +67,7 @@ Models download from HuggingFace the first time (~340 MB each).
 ### Reproduce the evaluation
 ```bash
 python scripts/download_benchmark.py --n 50 --out data/benchmark                                    # test set
-python scripts/download_benchmark.py --n 600 --out data/train --exclude data/benchmark --seed 1     # train set
+python scripts/download_benchmark.py --n 200 --out data/train --exclude data/benchmark --seed 1     # train set
 python scripts/train_probe.py --data data/train
 python scripts/evaluate.py --data data/benchmark --frames 8        # -> reports/REPORT.md
 pytest -q                                                          # unit tests

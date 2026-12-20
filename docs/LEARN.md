@@ -141,8 +141,9 @@ general patterns (**overfitting**). Regularisation punishes large weights to kee
 
 ### Step 2: Detect faces
 - Main detector: **MediaPipe Face Detector** (Google). Fast and accurate for close and medium-distance faces.
-- Backup: **OpenCV Haar cascade**, a classic 2001 method. Used if MediaPipe isn't installed or finds nothing
+- Backup: **OpenCV YuNet**, a small neural-network detector. Used when MediaPipe finds nothing
   (for example, small faces far from the camera).
+- Last resort: **OpenCV Haar cascade**, a classic 2001 method, only if YuNet can't be loaded.
 
 ### Step 3: Crop with a margin
 The detector's box is tight around the face. We make it **square** and **25% bigger**. Why? Face-swap
@@ -192,8 +193,8 @@ deepfake/
 ### `faces.py`
 - `expand_box(...)`: turns a tight `(x, y, w, h)` box into a square box with margin, **clipped** so it never goes
   outside the image. Clipping matters: negative indices in numpy wrap around and would give garbage crops.
-- `FaceDetector.__init__`: tries MediaPipe; if that fails, uses only Haar. The MediaPipe model file (~230 KB)
-  downloads automatically on first use.
+- `FaceDetector.__init__`: loads MediaPipe plus YuNet as the backup (Haar only if YuNet fails). Both model files
+  (~230 KB each) download automatically on first use.
 - `FaceDetector.detect(rgb)`: returns a list of `Face(bbox, crop, score)`, **biggest face first** (the biggest face
   is usually the subject of the video).
 - `load_image_rgb(...)`: uses `np.fromfile` + `cv2.imdecode` instead of `cv2.imread`, because `cv2.imread` fails on
@@ -340,8 +341,12 @@ Fix: switched to the newer **MediaPipe Tasks API**, which needs a model file, do
 **Lesson:** tutorials go out of date; read the current docs, and make silent fallbacks visible.
 
 ### 3. Small faces were missed
-MediaPipe's short-range model missed a small, distant face in a test image. Fix: if MediaPipe finds nothing, try the
-Haar cascade. Two simple detectors cover each other's weaknesses.
+MediaPipe's short-range model missed a small, distant face (a footballer, ~30 pixels wide) in a test image. The
+first backup, the Haar cascade, then made it worse: it boxed the player's chest instead of his face (a false
+positive). Fix: replace Haar with **YuNet**, a small CNN detector in OpenCV, which found the real face with 92%
+confidence. The app also labels faces under 64 pixels as "less reliable", since a 30-pixel face scaled up to
+224x224 has almost no detail left for the classifier.
+**Lesson:** look at the boxes, not just the count. "1 face found" can still be the wrong thing.
 
 ### 4. Avoiding fooling ourselves (leakage)
 Frames of one video are near-duplicates, so a normal random split would give inflated scores. Fix: `GroupKFold` by

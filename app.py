@@ -70,7 +70,8 @@ def face_gallery(faces, cols: int = 6):
     for i, f in enumerate(faces):
         with columns[i % cols]:
             st.image(f.crop, width="stretch")
-            st.caption(f"Face {i + 1}: {verdict(f.p_fake, threshold, band)} | {f.p_fake:.1%}")
+            small = " | small face, less reliable" if min(f.crop.shape[:2]) < 64 else ""
+            st.caption(f"Face {i + 1}: {verdict(f.p_fake, threshold, band)} | {f.p_fake:.1%}{small}")
 
 
 # --------------------------------------------------------------------------- UI
