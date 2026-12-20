@@ -98,3 +98,14 @@ Both need `models/dfdc_probe.joblib` committed (23 KB) for the probe to show up.
 - The probe was trained and tested on DFDC only. Expect lower accuracy on other sources (e.g. Celeb-DF, diffusion images).
   DFDC fakes are made from real videos of the same paid actors, so actors can overlap between train and test.
 - Scores are not calibrated probabilities. A FAKE verdict is evidence, not proof. Don't use it to accuse real people.
+
+## Credits
+
+| Part | Source | Ours? |
+|---|---|---|
+| Pipeline, web app, evaluation, video aggregation | This project | Yes |
+| DFDC-tuned linear probe (`models/dfdc_probe.joblib`) | Trained in this project (`scripts/train_probe.py`) | Yes |
+| ViT deepfake classifiers | [prithivMLmods/Deep-Fake-Detector-v2-Model](https://huggingface.co/prithivMLmods/Deep-Fake-Detector-v2-Model), [dima806/deepfake_vs_real_image_detection](https://huggingface.co/dima806/deepfake_vs_real_image_detection) | No, pre-trained, used as-is (the probe reuses dima806's frozen features) |
+| Face detectors | Google MediaPipe Face Detector, OpenCV YuNet | No |
+| Data | DFDC (Meta), via [dfb-data/deep-fake-detection-cropped](https://huggingface.co/datasets/dfb-data/deep-fake-detection-cropped) | No |
+

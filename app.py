@@ -19,6 +19,47 @@ from deepfake_detector import (AGGREGATIONS, IMAGE_EXTS, MODEL_REGISTRY, VIDEO_E
 
 st.set_page_config(page_title="Deepfake Detector", page_icon=None, layout="wide")
 
+st.markdown("""<style>
+.block-container {max-width: 1400px; padding-top: 2rem;}
+button[data-baseweb="tab"] {border-radius: 8px 8px 0 0; padding: 0 14px; transition: background .15s, color .15s;}
+button[data-baseweb="tab"]:hover {background: #f2f6fc; color: #257de0;}
+[data-testid="stFileUploaderDropzone"] {border-radius: 12px; transition: border-color .15s, background .15s;}
+[data-testid="stFileUploaderDropzone"]:hover {border-color: #257de0; background: #f5f9ff;}
+.stButton button, [data-testid="stBaseButton-secondary"] {transition: transform .1s, box-shadow .15s;}
+.stButton button:hover {transform: translateY(-1px); box-shadow: 0 2px 8px rgba(11,11,11,.08);}
+.cmp-wrap {overflow-x: auto; -webkit-overflow-scrolling: touch;}
+.cmp {width: 100%; min-width: 560px; border-collapse: separate; border-spacing: 0 8px; font-size: .95rem;}
+.cmp th {text-align: left; color: #666; font-weight: 600; font-size: .75rem; text-transform: uppercase;
+         letter-spacing: .05em; padding: 0 14px; border: none;}
+.cmp td {background: #fff; padding: 14px; border: none; border-top: 1px solid #e7e7e7;
+         border-bottom: 1px solid #e7e7e7; vertical-align: middle; transition: background .15s;}
+.cmp td:first-child {border-left: 1px solid #e7e7e7; border-radius: 10px 0 0 10px;}
+.cmp td:last-child {border-right: 1px solid #e7e7e7; border-radius: 0 10px 10px 0;}
+.cmp tr.row:hover td {background: #f9f9f9;}
+.cmp tr.ours td {background: #eef5fe; border-color: #84b9f3;}
+.cmp tr.ours:hover td {background: #e3effd;}
+.cmp tr.ours td:first-child {border-left: 4px solid #257de0;}
+.cmp td.num {font-variant-numeric: tabular-nums; color: #191919;}
+.tag {display: inline-block; font-size: .68rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+      margin-right: 8px; letter-spacing: .04em; vertical-align: middle;}
+.tag-ours {background: #257de0; color: #fff;}
+.tag-pre {background: #efefef; color: #666;}
+.model-name {font-weight: 600; color: #191919; vertical-align: middle;}
+.model-sub {color: #666; font-size: .8rem; margin-top: 4px;}
+.pct {font-variant-numeric: tabular-nums; font-weight: 600; color: #191919; margin-bottom: 6px;}
+.bar {position: relative; height: 8px; background: #e7e7e7; border-radius: 4px; min-width: 120px;}
+.bar span {display: block; height: 100%; background: #257de0; border-radius: 4px;}
+.bar i {position: absolute; top: -4px; bottom: -4px; width: 2px; background: #191919; border-radius: 1px;}
+.badge {display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: .8rem;
+        padding: 4px 12px; border-radius: 999px; white-space: nowrap;}
+.badge-FAKE {background: #fdecec; color: #b42324;}
+.badge-REAL {background: #e6f6e9; color: #006c10;}
+.badge-UNCERTAIN {background: #fff4d6; color: #7a5300;}
+.notice {display: flex; gap: 12px; align-items: flex-start; padding: 14px 18px; border-radius: 12px;
+         background: #fff8e6; border: 1px solid #f6d48a; color: #191919; line-height: 1.5; margin-top: 4px;}
+.notice .icon {font-size: 1.25rem; line-height: 1.2; color: #b07800;}
+</style>""", unsafe_allow_html=True)
+
 VERDICT_STYLE = {
     "FAKE": ("", "error", "Likely AI-manipulated"),
     "UNCERTAIN": ("", "warning", "Uncertain - inspect manually"),
@@ -40,8 +81,8 @@ def get_detector(margin: float, min_conf: float):
 # --------------------------------------------------------------------------- sidebar
 st.sidebar.title("Settings")
 _models = list(MODEL_REGISTRY)
-model_name = st.sidebar.selectbox("Classifier", _models, index=len(_models) - 1,
-                                  help="The DFDC-tuned probe (last) scored best in our evaluation.")
+model_name = st.sidebar.selectbox("Classifier", _models, index=0,
+                                  help="'Ours' was trained in this project and scored best in our evaluation.")
 threshold = st.sidebar.slider("Fake threshold", 0.05, 0.95, 0.5, 0.05,
                               help="P(fake) at or above this counts as fake.")
 band = st.sidebar.slider("Uncertain band (+/-)", 0.0, 0.3, 0.1, 0.05,
@@ -63,6 +104,32 @@ def show_verdict(p: float, label: str = "Overall"):
     icon, kind, text = VERDICT_STYLE[v]
     getattr(st, kind)(f"**{v}** - {text}  |  {label} P(fake) = **{p:.1%}**")
     st.progress(min(max(p, 0.0), 1.0), text=f"P(fake) {p:.1%}  (threshold {threshold:.0%})")
+
+
+BENCHMARK_ACC = {"Ours": "89%", "prithivMLmods": "47%", "dima806": "45%"}  # reports/REPORT.md, 100 DFDC videos
+
+
+def compare_table_html(rows, threshold: float) -> str:
+    """Comparison table: ours highlighted, P(fake) as a bar with a threshold tick, verdict badges."""
+    icons = {"FAKE": "&#10005;", "REAL": "&#10003;", "UNCERTAIN": "!"}
+    body = []
+    for r in rows:
+        name = r["model"]
+        ours = name.startswith("Ours")
+        short = name.split(": ", 1)[-1]
+        acc = next((v for k, v in BENCHMARK_ACC.items() if k in name), None)
+        tag = '<span class="tag tag-ours">OURS</span>' if ours else '<span class="tag tag-pre">PRE-TRAINED</span>'
+        sub = f'<div class="model-sub">{acc} accuracy on DFDC test</div>' if acc else ""
+        p = 0.0 if np.isnan(r["p"]) else r["p"]
+        body.append(
+            f'<tr class="row{" ours" if ours else ""}">'
+            f'<td>{tag}<span class="model-name">{short}</span>{sub}</td>'
+            f'<td><div class="pct">{p:.1%}</div><div class="bar"><span style="width:{p * 100:.1f}%"></span>'
+            f'<i style="left:{threshold * 100:.0f}%"></i></div></td>'
+            f'<td><span class="badge badge-{r["verdict"]}">{icons[r["verdict"]]} {r["verdict"]}</span></td>'
+            f'<td class="num">{r["faces"]}</td></tr>')
+    return ('<div class="cmp-wrap"><table class="cmp"><thead><tr><th>Model</th><th>P(fake)</th>'
+            '<th>Verdict</th><th>Faces</th></tr></thead><tbody>' + "".join(body) + "</tbody></table></div>")
 
 
 def face_gallery(faces, cols: int = 6):
@@ -170,17 +237,25 @@ with tab_cmp:
     upc = st.file_uploader("Upload an image", type=[e[1:] for e in IMAGE_EXTS], key="cmp")
     if upc:
         rgb = load_image_rgb(upc.getvalue())
-        st.image(rgb, width=320)
+        left, right = st.columns([2, 3], gap="large")  # stacks vertically on mobile
+        with left:
+            with st.container(border=True):
+                st.image(rgb, width="stretch", caption=upc.name)
         rows = []
-        for name in MODEL_REGISTRY:
-            clf = get_classifier(name)
-            r = analyze_image(rgb, detector, clf)
-            rows.append({"model": name, "P(fake)": r.p_fake, "verdict": verdict(r.p_fake, threshold, band),
-                         "faces": 0 if r.used_full_image else len(r.faces)})
-        cdf = pd.DataFrame(rows)
-        st.dataframe(cdf.style.format({"P(fake)": "{:.1%}"}), width="stretch", hide_index=True)
-        if cdf["verdict"].nunique() > 1:
-            st.warning("The models disagree - a sign this media is hard or out-of-distribution for at least one.")
+        with right, st.spinner("Running all models..."):
+            for name in MODEL_REGISTRY:
+                r = analyze_image(rgb, detector, get_classifier(name))
+                rows.append({"model": name, "p": r.p_fake, "verdict": verdict(r.p_fake, threshold, band),
+                             "faces": 0 if r.used_full_image else len(r.faces)})
+            st.markdown(compare_table_html(rows, threshold), unsafe_allow_html=True)
+            if len({r["verdict"] for r in rows}) > 1:
+                ours = next((r for r in rows if r["model"].startswith("Ours")), None)
+                extra = (f" Our model, which scored best on the DFDC benchmark, says <b>{ours['verdict']}</b>."
+                         if ours else "")
+                st.markdown(
+                    '<div class="notice"><span class="icon">&#9888;</span><div><b>The models disagree.</b> '
+                    "This image is hard, or unlike the data at least one model was trained on." + extra +
+                    "</div></div>", unsafe_allow_html=True)
 
 # ---- About ------------------------------------------------------------------
 with tab_about:

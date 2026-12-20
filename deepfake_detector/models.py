@@ -15,8 +15,8 @@ from PIL import Image
 # Display name -> HuggingFace model id. Both are ViT image classifiers fine-tuned on
 # real vs. deepfake face crops. Add your own fine-tuned model here.
 MODEL_REGISTRY: dict[str, str] = {
-    "ViT Deepfake Detector v2 (prithivMLmods)": "prithivMLmods/Deep-Fake-Detector-v2-Model",
-    "ViT Deepfake vs Real (dima806)": "dima806/deepfake_vs_real_image_detection",
+    "Pre-trained: ViT Deepfake Detector v2 (prithivMLmods)": "prithivMLmods/Deep-Fake-Detector-v2-Model",
+    "Pre-trained: ViT Deepfake vs Real (dima806)": "dima806/deepfake_vs_real_image_detection",
 }
 DEFAULT_MODEL = next(iter(MODEL_REGISTRY))
 
@@ -105,8 +105,10 @@ class ProbeClassifier:
 
 # Register the probe only once it has been trained.
 PROBE_PATH = Path(__file__).resolve().parent.parent / "models" / "dfdc_probe.joblib"
-if PROBE_PATH.exists():
-    MODEL_REGISTRY["DFDC-tuned linear probe (trained in this repo)"] = f"probe:{PROBE_PATH}"
+OURS_NAME = "Ours: DFDC-tuned linear probe (trained in this project)"
+if PROBE_PATH.exists():  # ours goes first: it is the default and the best model on our benchmark
+    MODEL_REGISTRY = {OURS_NAME: f"probe:{PROBE_PATH}", **MODEL_REGISTRY}
+DEFAULT_MODEL = next(iter(MODEL_REGISTRY))
 
 
 def load_classifier(name_or_id: str = DEFAULT_MODEL, device: str | None = None):
