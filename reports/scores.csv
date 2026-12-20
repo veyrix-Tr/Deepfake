@@ -1,0 +1,301 @@
+model,file,label,p_fake,pred
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\bgsluarwyl.mp4,0,0.12067030795982905,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\bxxynjbyth.mp4,0,0.11472473479807377,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\cgacynuzzc.mp4,0,0.16772679053246975,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\cxobtfqqqo.mp4,0,0.13922639042139054,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\dafhnjbgjp.mp4,0,0.1631809826940298,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\daxppvplei.mp4,0,0.2610125131905079,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\eitfpxnzwo.mp4,0,0.19793018978089094,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\eiwtggvtfp.mp4,0,0.13749480247497559,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\elxlnjzmzi.mp4,0,0.2898965636268258,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\gefugazrua.mp4,0,0.0965893343091011,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\gpzlnnljhn.mp4,0,0.13523357063531877,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\hmugoovuhr.mp4,0,0.13012741186789104,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\htrkeemhkr.mp4,0,0.2373983383178711,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\hvierltlmq.mp4,0,0.659734096378088,1
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\iomrpnpqyn.mp4,0,0.5786658599972725,1
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\jkxrjgnksq.mp4,0,0.3659487622124808,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\jpjyldcxnl.mp4,0,0.221929089166224,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\jtcdnrwmwn.mp4,0,0.10166478250175714,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\kdzihtzpkr.mp4,0,0.5625552535057068,1
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\kxtlzlwfsa.mp4,0,0.0757930970617703,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\lcdrsvfquk.mp4,0,0.0703706219792366,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\lzexzlshim.mp4,0,0.2649982124567032,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\mqlnnysqzj.mp4,0,0.28275623824447393,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\nbbxssrkhg.mp4,0,0.1298707677051425,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\nlktemafjx.mp4,0,0.20505693275481462,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\novarhxpbj.mp4,0,0.09482890646904707,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\oggtplowfa.mp4,0,0.18090212624520063,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\omodwoqqhv.mp4,0,0.33846249617636204,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\osqruujwxd.mp4,0,0.09539147559553385,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\piyckbokjg.mp4,0,0.6358705908060074,1
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\pmhqncskwo.mp4,0,0.22017283644527197,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\pslnizmjib.mp4,0,0.6493583023548126,1
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\pzkdefgfyc.mp4,0,0.1371288016438484,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\qooxnxqqjb.mp4,0,0.07758418191224337,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\qwdoikpbwm.mp4,0,0.185086733661592,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\rocmxliauc.mp4,0,0.4036232493817806,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\sfqbvdhifm.mp4,0,0.3487136270850897,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\smzplltnou.mp4,0,0.1067770921758243,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\sqsaiehvhb.mp4,0,0.41772782150655985,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\tjbqbxpelz.mp4,0,0.2649420462548733,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\uuqrzdhjuh.mp4,0,0.10505976900458336,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\vntbyeepdy.mp4,0,0.13961421698331833,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\whbxafllos.mp4,0,0.24260852579027414,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\xaufrrlmgw.mp4,0,0.2163105420768261,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\xdyuwpzbyz.mp4,0,0.10492623876780272,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\xxzefxwyku.mp4,0,0.33149695955216885,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\ylntmnbfvk.mp4,0,0.1260580768187841,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\yovkaudkhn.mp4,0,0.10750484745949507,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\yrxljghbmn.mp4,0,0.3210567645728588,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\real\zozjzdrvtp.mp4,0,0.1756970677524805,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\aabdnomlru.mp4,1,0.47262035124003887,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\abhqmggsqu.mp4,1,0.07455470710992813,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\ahtoprtppg.mp4,1,0.3897040954657963,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\akmmrizujh.mp4,1,0.18702047877013683,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\alxpnosgtc.mp4,1,0.17191436048597097,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\amapzzdqse.mp4,1,0.1349610947072506,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\amgcrtdght.mp4,1,0.07139246804373604,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\aofrdmqnya.mp4,1,0.10097993724048138,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\aqiwuvxump.mp4,1,0.33306317776441574,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\asrolirrqe.mp4,1,0.3366768816486001,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\axzjovaktp.mp4,1,0.10015271231532097,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\azlwgfnjpi.mp4,1,0.1485292911529541,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bciuzbjoxq.mp4,1,0.32992506120353937,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bemkbovwsz.mp4,1,0.33130503073334694,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\beyrhsvlrt.mp4,1,0.3037742041051388,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bfeewgzrbr.mp4,1,0.10877783969044685,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bkjqhzjyti.mp4,1,0.2353325942531228,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bkwqojntbf.mp4,1,0.5177911147475243,1
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bmdrytwxjp.mp4,1,0.08442434016615152,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bocdttfbsu.mp4,1,0.343085577711463,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\borvrzlpon.mp4,1,0.1694704070687294,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bpogbhuwvd.mp4,1,0.1268516080453992,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bpxitgkwkm.mp4,1,0.22706418484449387,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bpykroksyw.mp4,1,0.19722942914813757,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\bxejcionpa.mp4,1,0.18562668189406395,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\byyyvzsaet.mp4,1,0.39681817293167115,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cgnhytdbnt.mp4,1,0.48012223839759827,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\chayotcuqs.mp4,1,0.30535336264542173,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cmxooumvba.mp4,1,0.3121023029088974,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cnnyovajio.mp4,1,0.17533601727336645,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cpwmxjfltv.mp4,1,0.2917664013803005,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\ctwvhdkmkx.mp4,1,0.0809604562819004,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cujsfckgxq.mp4,1,0.33253814918654306,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cuwoemoaai.mp4,1,0.08491028845310211,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cuxqfnwzus.mp4,1,0.19545781519263983,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cvovxjmzsl.mp4,1,0.39017591439187527,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cvwbvedicl.mp4,1,0.10481541883200407,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\cyqnqhfzsc.mp4,1,0.3085726403764316,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\daflehvuam.mp4,1,0.363890266418457,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\dbyhjoeslx.mp4,1,0.23555440455675125,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\ddylopxpuw.mp4,1,0.46263643602530163,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\dfrubjbopu.mp4,1,0.40375856775790453,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\dgstkakoiv.mp4,1,0.25352229829877615,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\djcuqtgccw.mp4,1,0.35998501256108284,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\dqcmqcmmba.mp4,1,0.11327462792396545,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\dwowalvgfk.mp4,1,0.6312140464782715,1
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\dwynqbgsue.mp4,1,0.12672088667750359,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\dxraevezxe.mp4,1,0.10096533064331327,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\dzpftjovem.mp4,1,0.0835236484805743,0
+ViT Deepfake Detector v2 (prithivMLmods),data\benchmark\fake\ecjjzukqpy.mp4,1,0.37358273565769196,0
+ViT Deepfake vs Real (dima806),data\benchmark\real\bgsluarwyl.mp4,0,0.8367981314659119,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\bxxynjbyth.mp4,0,0.9983867555856705,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\cgacynuzzc.mp4,0,0.9909098669886589,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\cxobtfqqqo.mp4,0,0.9417861700057983,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\dafhnjbgjp.mp4,0,0.9198996797204018,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\daxppvplei.mp4,0,0.954685315489769,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\eitfpxnzwo.mp4,0,0.965880922973156,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\eiwtggvtfp.mp4,0,0.9906097735677447,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\elxlnjzmzi.mp4,0,0.700555581599474,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\gefugazrua.mp4,0,0.9278510570526123,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\gpzlnnljhn.mp4,0,0.7426544189453125,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\hmugoovuhr.mp4,0,0.9570412380354745,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\htrkeemhkr.mp4,0,0.5901944547891617,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\hvierltlmq.mp4,0,0.5093478858470917,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\iomrpnpqyn.mp4,0,0.609451643191278,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\jkxrjgnksq.mp4,0,0.5936535415904862,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\jpjyldcxnl.mp4,0,0.8740345910191536,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\jtcdnrwmwn.mp4,0,0.9860369637608528,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\kdzihtzpkr.mp4,0,0.743320882320404,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\kxtlzlwfsa.mp4,0,0.38505882982696804,0
+ViT Deepfake vs Real (dima806),data\benchmark\real\lcdrsvfquk.mp4,0,0.9950156807899475,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\lzexzlshim.mp4,0,0.9760179221630096,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\mqlnnysqzj.mp4,0,0.9259863197803497,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\nbbxssrkhg.mp4,0,0.930951677262783,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\nlktemafjx.mp4,0,0.9818226620554924,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\novarhxpbj.mp4,0,0.9859468415379524,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\oggtplowfa.mp4,0,0.8247957080602646,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\omodwoqqhv.mp4,0,0.8836008682847023,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\osqruujwxd.mp4,0,0.98218984156847,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\piyckbokjg.mp4,0,0.590652871876955,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\pmhqncskwo.mp4,0,0.9733204543590546,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\pslnizmjib.mp4,0,0.8937286883592606,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\pzkdefgfyc.mp4,0,0.8098883688449859,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\qooxnxqqjb.mp4,0,0.9986691325902939,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\qwdoikpbwm.mp4,0,0.914428785443306,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\rocmxliauc.mp4,0,0.7981612831354141,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\sfqbvdhifm.mp4,0,0.9786940217018127,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\smzplltnou.mp4,0,0.8899895633969989,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\sqsaiehvhb.mp4,0,0.8360805502161384,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\tjbqbxpelz.mp4,0,0.7948446813970804,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\uuqrzdhjuh.mp4,0,0.8920642174780369,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\vntbyeepdy.mp4,0,0.9935266971588135,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\whbxafllos.mp4,0,0.652237850241363,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\xaufrrlmgw.mp4,0,0.9780306220054626,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\xdyuwpzbyz.mp4,0,0.9899866878986359,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\xxzefxwyku.mp4,0,0.42885625176131725,0
+ViT Deepfake vs Real (dima806),data\benchmark\real\ylntmnbfvk.mp4,0,0.996840258439382,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\yovkaudkhn.mp4,0,0.990760862827301,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\yrxljghbmn.mp4,0,0.705068800598383,1
+ViT Deepfake vs Real (dima806),data\benchmark\real\zozjzdrvtp.mp4,0,0.9584163203835487,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\aabdnomlru.mp4,1,0.22982907015830278,0
+ViT Deepfake vs Real (dima806),data\benchmark\fake\abhqmggsqu.mp4,1,0.5989926576614379,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\ahtoprtppg.mp4,1,0.9957307917731149,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\akmmrizujh.mp4,1,0.91433135420084,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\alxpnosgtc.mp4,1,0.8163655176758766,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\amapzzdqse.mp4,1,0.8796715959906578,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\amgcrtdght.mp4,1,0.773758698787008,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\aofrdmqnya.mp4,1,0.873386800289154,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\aqiwuvxump.mp4,1,0.2877053767442703,0
+ViT Deepfake vs Real (dima806),data\benchmark\fake\asrolirrqe.mp4,1,0.586747482419014,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\axzjovaktp.mp4,1,0.9883181750774384,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\azlwgfnjpi.mp4,1,0.9848065972328186,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bciuzbjoxq.mp4,1,0.9934689551591873,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bemkbovwsz.mp4,1,0.6415580846369267,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\beyrhsvlrt.mp4,1,0.8298333510756493,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bfeewgzrbr.mp4,1,0.9959173500537872,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bkjqhzjyti.mp4,1,0.9145364537835121,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bkwqojntbf.mp4,1,0.17201851028949022,0
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bmdrytwxjp.mp4,1,0.9907523691654205,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bocdttfbsu.mp4,1,0.9865128323435783,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\borvrzlpon.mp4,1,0.7933847109476725,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bpogbhuwvd.mp4,1,0.9097409173846245,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bpxitgkwkm.mp4,1,0.9315851554274559,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bpykroksyw.mp4,1,0.9524425491690636,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\bxejcionpa.mp4,1,0.7547786682844162,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\byyyvzsaet.mp4,1,0.49619985520839693,0
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cgnhytdbnt.mp4,1,0.29967515217140317,0
+ViT Deepfake vs Real (dima806),data\benchmark\fake\chayotcuqs.mp4,1,0.9224818434034076,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cmxooumvba.mp4,1,0.19006552128121257,0
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cnnyovajio.mp4,1,0.9375900030136108,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cpwmxjfltv.mp4,1,0.7994814775884151,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\ctwvhdkmkx.mp4,1,0.8654887974262238,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cujsfckgxq.mp4,1,0.9893989903586251,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cuwoemoaai.mp4,1,0.6131144613027573,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cuxqfnwzus.mp4,1,0.738776383921504,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cvovxjmzsl.mp4,1,0.9797621369361877,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cvwbvedicl.mp4,1,0.8542413786053658,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\cyqnqhfzsc.mp4,1,0.6706073156424931,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\daflehvuam.mp4,1,0.8877455234527588,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\dbyhjoeslx.mp4,1,0.9638496041297913,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\ddylopxpuw.mp4,1,0.34190241309503716,0
+ViT Deepfake vs Real (dima806),data\benchmark\fake\dfrubjbopu.mp4,1,0.8366803098469973,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\dgstkakoiv.mp4,1,0.987021803855896,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\djcuqtgccw.mp4,1,0.9004802703857422,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\dqcmqcmmba.mp4,1,0.9929751276969909,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\dwowalvgfk.mp4,1,0.5854627132415772,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\dwynqbgsue.mp4,1,0.8078953921794891,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\dxraevezxe.mp4,1,0.9012423498289925,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\dzpftjovem.mp4,1,0.6645532051722208,1
+ViT Deepfake vs Real (dima806),data\benchmark\fake\ecjjzukqpy.mp4,1,0.9421506183488029,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\bgsluarwyl.mp4,0,0.42869313593421665,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\bxxynjbyth.mp4,0,0.27367851696908474,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\cgacynuzzc.mp4,0,0.32757081708405167,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\cxobtfqqqo.mp4,0,0.25514995455741885,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\dafhnjbgjp.mp4,0,0.27845364762470126,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\daxppvplei.mp4,0,0.25323639943962917,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\eitfpxnzwo.mp4,0,0.5613299990072846,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\eiwtggvtfp.mp4,0,0.07714609505741724,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\elxlnjzmzi.mp4,0,0.08925076175364666,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\gefugazrua.mp4,0,0.18392206877470016,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\gpzlnnljhn.mp4,0,0.16072015464305878,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\hmugoovuhr.mp4,0,0.11867278069257736,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\htrkeemhkr.mp4,0,0.33425733596086504,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\hvierltlmq.mp4,0,0.14752858830615878,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\iomrpnpqyn.mp4,0,0.42225665133446455,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\jkxrjgnksq.mp4,0,0.025219122463438128,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\jpjyldcxnl.mp4,0,0.10435243940446526,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\jtcdnrwmwn.mp4,0,0.21665591280907393,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\kdzihtzpkr.mp4,0,0.5413872003555298,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\kxtlzlwfsa.mp4,0,0.2942791836602347,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\lcdrsvfquk.mp4,0,0.01739046350121498,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\lzexzlshim.mp4,0,0.9193572998046875,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\mqlnnysqzj.mp4,0,0.12208439107052982,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\nbbxssrkhg.mp4,0,0.2293871235451661,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\nlktemafjx.mp4,0,0.15813980740495026,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\novarhxpbj.mp4,0,0.32620173692703247,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\oggtplowfa.mp4,0,0.4019359853118658,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\omodwoqqhv.mp4,0,0.5642563406436238,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\osqruujwxd.mp4,0,0.11218613410619582,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\piyckbokjg.mp4,0,0.49331182008609176,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\pmhqncskwo.mp4,0,0.11516416829545051,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\pslnizmjib.mp4,0,0.08698180341161788,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\pzkdefgfyc.mp4,0,0.22439679130911827,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\qooxnxqqjb.mp4,0,0.38207544293254614,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\qwdoikpbwm.mp4,0,0.021883329725824296,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\rocmxliauc.mp4,0,0.08465462311869487,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\sfqbvdhifm.mp4,0,0.16092713619582355,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\smzplltnou.mp4,0,0.06916744388373834,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\sqsaiehvhb.mp4,0,0.136697173002176,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\tjbqbxpelz.mp4,0,0.3058470622636378,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\uuqrzdhjuh.mp4,0,0.20193529294920154,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\vntbyeepdy.mp4,0,0.10445810080273077,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\whbxafllos.mp4,0,0.1506582337897271,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\xaufrrlmgw.mp4,0,0.3101574848406017,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\xdyuwpzbyz.mp4,0,0.07683979118883144,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\xxzefxwyku.mp4,0,0.16526198107749224,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\ylntmnbfvk.mp4,0,0.06547874020179734,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\yovkaudkhn.mp4,0,0.14897974720224738,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\yrxljghbmn.mp4,0,0.44748895429074764,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\real\zozjzdrvtp.mp4,0,0.2838078576605767,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\aabdnomlru.mp4,1,0.8406690843403339,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\abhqmggsqu.mp4,1,0.8080007910728455,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\ahtoprtppg.mp4,1,0.7874374102268901,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\akmmrizujh.mp4,1,0.7375000603497028,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\alxpnosgtc.mp4,1,0.5257670916616917,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\amapzzdqse.mp4,1,0.8741204664111137,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\amgcrtdght.mp4,1,0.7739632044519696,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\aofrdmqnya.mp4,1,0.43894242122769356,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\aqiwuvxump.mp4,1,0.9984565774599711,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\asrolirrqe.mp4,1,0.8041301071643829,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\axzjovaktp.mp4,1,0.7984252870082855,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\azlwgfnjpi.mp4,1,0.9992450475692749,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bciuzbjoxq.mp4,1,0.34524984285235405,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bemkbovwsz.mp4,1,0.48950888589024544,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\beyrhsvlrt.mp4,1,0.8505963906645775,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bfeewgzrbr.mp4,1,0.744935005903244,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bkjqhzjyti.mp4,1,0.605064133182168,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bkwqojntbf.mp4,1,0.7452409118413925,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bmdrytwxjp.mp4,1,0.8795479275286198,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bocdttfbsu.mp4,1,0.3705018092878163,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\borvrzlpon.mp4,1,0.55644158522288,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bpogbhuwvd.mp4,1,0.8463459759950638,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bpxitgkwkm.mp4,1,0.9729867354035378,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bpykroksyw.mp4,1,0.8971085771918297,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\bxejcionpa.mp4,1,0.6107130609452724,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\byyyvzsaet.mp4,1,0.9657061696052551,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cgnhytdbnt.mp4,1,0.7534861192107201,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\chayotcuqs.mp4,1,0.8801327177456447,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cmxooumvba.mp4,1,0.8182250112295151,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cnnyovajio.mp4,1,0.7575145149603486,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cpwmxjfltv.mp4,1,0.8990636169910431,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\ctwvhdkmkx.mp4,1,0.6259081959724426,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cujsfckgxq.mp4,1,0.7556719481945038,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cuwoemoaai.mp4,1,0.8696644455194473,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cuxqfnwzus.mp4,1,0.7407060787081718,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cvovxjmzsl.mp4,1,0.9347110465168953,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cvwbvedicl.mp4,1,0.5440119211561978,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\cyqnqhfzsc.mp4,1,0.750744606767382,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\daflehvuam.mp4,1,0.9809554100036622,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\dbyhjoeslx.mp4,1,0.7968466766178608,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\ddylopxpuw.mp4,1,0.763412614663442,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\dfrubjbopu.mp4,1,0.805379182100296,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\dgstkakoiv.mp4,1,0.8905223906040192,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\djcuqtgccw.mp4,1,0.7629794999957085,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\dqcmqcmmba.mp4,1,0.45281933397054674,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\dwowalvgfk.mp4,1,0.12323367949575185,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\dwynqbgsue.mp4,1,0.7140720188617706,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\dxraevezxe.mp4,1,0.775912949017116,1
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\dzpftjovem.mp4,1,0.4171323974927266,0
+DFDC-tuned linear probe (trained in this repo),data\benchmark\fake\ecjjzukqpy.mp4,1,0.9402178866522652,1

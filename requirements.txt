@@ -1,0 +1,15 @@
+# CPU-only PyTorch (much smaller download; works on Streamlit Cloud / HF Spaces free tier)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+transformers>=4.40
+streamlit>=1.47
+opencv-python-headless>=4.9
+mediapipe>=0.10.14
+numpy
+pandas
+pillow
+altair
+scikit-learn
+joblib
+matplotlib
+huggingface_hub
